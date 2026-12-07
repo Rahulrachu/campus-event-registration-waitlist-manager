@@ -1,0 +1,7 @@
+# Runtime registration data (may contain participant information)
+participants.json
+participants.json.tmp
+
+# Python artifacts
+__pycache__/
+*.py[cod]
